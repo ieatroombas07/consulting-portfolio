@@ -1,6 +1,6 @@
 # Consulting portfolio
 
-A chronological collection of student case presentations with short summaries, team credits and reflections. Each reflection links to one slide that illustrates the skill.
+A chronological collection of my case presentations with short summaries showing growth. Each reflection links to one slide that illustrates the skill.
 
 ## View the site
 
